@@ -1,15 +1,16 @@
 <!-- 04_Use_DLC.md -->
 ---
+
 title: Use DeepLabCut Container
 nav_order: 5
 parent: Landing
 ---
 
-← **[[Landing]]**
+← **[[Home]]**
 
 # DeepLabCut 3.x (PyTorch)
 
-Core reference docs: <https://deeplabcut.github.io/DeepLabCut/> :contentReference[oaicite:5]{index=5}  
+Core reference docs: <https://deeplabcut.github.io/DeepLabCut/> :contentReference[oaicite:5]{index=5}
 YouTube channel: <https://www.youtube.com/channel/UC2HEbWpC_1v6i9RnDMy-dfA> :contentReference[oaicite:6]{index=6}
 
 ## Typical session
@@ -24,6 +25,6 @@ YouTube channel: <https://www.youtube.com/channel/UC2HEbWpC_1v6i9RnDMy-dfA> :con
 | Batch predict | `deeplabcut.analyze_videos ...` |
 | Plot & export | `deeplabcut.create_labeled_video ...` |
 
-Everything else (data sync, shutdown) is identical to **[[Use SLEAP]]**.
+Everything else (data sync, shutdown) is identical to **[[Use-SLEAP-App]]**.
 
-➡️ **[[FAQ + Contacts]]**
+➡️ **[[FAQ--Contacts]]**

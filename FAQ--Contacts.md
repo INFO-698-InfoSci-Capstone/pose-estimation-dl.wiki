@@ -1,11 +1,12 @@
 <!-- 05_FAQ_and_Contacts.md -->
 ---
+
 title: FAQ • Contacts • Extra Resources
 nav_order: 6
 parent: Landing
 ---
 
-← **[[Landing]]**
+← **[[Home]]**
 
 # FAQ
 
@@ -33,11 +34,11 @@ Add more as they appear.
 
 # Supplementary links
 
-* SLEAP Nature Methods paper :contentReference[oaicite:7]{index=7}  
-* DeepLabCut original paper  
-* Good primer on reproducible neuro‑behaviour pipelines (blog)  
+* SLEAP Nature Methods paper :contentReference[oaicite:7]{index=7}
+* DeepLabCut original paper
+* Good primer on reproducible neuro‑behaviour pipelines (blog)
 * Sample datasets (Zenodo DOI)
 
 ---
 
-_back to **[[Landing]]**_
+*back to **[[Home]]***

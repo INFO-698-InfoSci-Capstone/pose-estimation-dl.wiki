@@ -1,11 +1,12 @@
 <!-- 02_Setup_Jetstream2_Account.md -->
 ---
+
 title: Setup Jetstream2 Account
 nav_order: 3
 parent: Landing
 ---
 
-← **[[Landing / Welcome]]**
+← **[[Home]]**
 
 # Jetstream2 (JS2) Quick‑Start
 
@@ -18,4 +19,4 @@ JS2 gives you raw VMs with full root; great for heavier or custom workloads.
 | **3. Spin up a VM** | Use the JS2 portal → “Create Instance” → pick `GPU‑Large` template |
 | **4. Pull our image** | `docker pull ghcr.io/<org>/sleap-gpu:<tag>` |
 
-➡️ Ready? Jump to **[[Use SLEAP]]** or **[[Use DLC]]**.
+➡️ Ready? Jump to **[[Use-SLEAP-App]]** or **[[Use-DLC-App]]**.
