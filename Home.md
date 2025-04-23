@@ -5,18 +5,8 @@ Your **hassle-free, one-stop shop** for all things **pose estimation**, built fo
 
 ---
 
-## ✅ Ready to Start? Already know what you're looking for?
+## ✅ Ready to Start? Already know what you're looking for? Check out the navigation bar to the right 👉 
 
-Check out the Quick Start below and let’s get tracking!
-
-
-| Quick jump | Purpose |
-|------------|---------|
-| **[[Cyverse-Account-Setup]]** | Get a free CyVerse account & GPU hours |
-| **[[Jetstream-Account-Setup]]** | Request an ACCESS allocation on Jetstream2 |
-| **[[Use-SLEAP-App]]** | Launch, label, train, infer, save |
-| **[[Use-DLC-App]]** | Same, but with DeepLabCut |
-| **[[FAQ--Contacts]]** | Common pain points, who to ping |
 
 ## 🎯 Why You’re Here
 
