@@ -1,14 +1,22 @@
 <!-- 00_Landing.md -->
----
-
-title:  Welcome to the SLEAP + DeepLabCut Container Suite
-nav_order: 1
----
 
 # 👋 Welcome to **Fast Track**
 Your **hassle-free, one-stop shop** for all things **pose estimation**, built for researchers, students, and scientists who just want to get results—fast.
 
 ---
+
+## ✅ Ready to Start? Already know what you're looking for?
+
+Check out the Quick Start below and let’s get tracking!
+
+
+| Quick jump | Purpose |
+|------------|---------|
+| **[[Cyverse-Account-Setup]]** | Get a free CyVerse account & GPU hours |
+| **[[Jetstream-Account-Setup]]** | Request an ACCESS allocation on Jetstream2 |
+| **[[Use-SLEAP-App]]** | Launch, label, train, infer, save |
+| **[[Use-DLC-App]]** | Same, but with DeepLabCut |
+| **[[FAQ--Contacts]]** | Common pain points, who to ping |
 
 ## 🎯 Why You’re Here
 
@@ -100,19 +108,6 @@ Fast Track accelerates your research. No bloated installs, no outdated tutorials
 This is an evolving open-source project. If you're a developer, researcher, or TA and want to help, [contribute on GitHub](https://github.com/your-repo/wiki).
 
 ---
-
-## ✅ Ready to Start?
-
-Check out the [**Quick Start Guide**](/getting-started) and let’s get tracking!
-
-
-| Quick jump | Purpose |
-|------------|---------|
-| **[[Cyverse-Account-Setup]]** | Get a free CyVerse account & GPU hours |
-| **[[Jetstream-Account-Setup]]** | Request an ACCESS allocation on Jetstream2 |
-| **[[Use-SLEAP-App]]** | Launch, label, train, infer, save |
-| **[[Use-DLC-App]]** | Same, but with DeepLabCut |
-| **[[FAQ--Contacts]]** | Common pain points, who to ping |
 
 ## Why containers?
 
