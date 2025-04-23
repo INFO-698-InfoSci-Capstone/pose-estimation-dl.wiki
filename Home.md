@@ -2,13 +2,14 @@
 
 # 👋 Welcome to **Fast Track**
 
-![image](https://github.com/user-attachments/assets/37bf89ac-a4ed-4d09-a6cc-2c47063ed5a6)
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/37bf89ac-a4ed-4d09-a6cc-2c47063ed5a6" alt="image">
+</p>
 Your **hassle-free, one-stop shop** for all things **pose estimation**, built for researchers, students, and scientists who just want to get results—fast.
 
 ---
 
-## ✅ Ready to Start? Already know what you're looking for? Check out the navigation bar to the right 👉 
+## ✅ Ready to Start? Already know what you're looking for? Check out the navigation bar to the right 👉
 
 
 ## 🎯 Why You’re Here
