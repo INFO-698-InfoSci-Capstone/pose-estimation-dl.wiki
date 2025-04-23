@@ -1,6 +1,9 @@
 <!-- 00_Landing.md -->
 
 # 👋 Welcome to **Fast Track**
+
+![image](https://github.com/user-attachments/assets/37bf89ac-a4ed-4d09-a6cc-2c47063ed5a6)
+
 Your **hassle-free, one-stop shop** for all things **pose estimation**, built for researchers, students, and scientists who just want to get results—fast.
 
 ---
