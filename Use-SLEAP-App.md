@@ -1,15 +1,7 @@
 <!-- 03_Use_SLEAP.md -->
 ---
 
-
-
-← **[[Home]]** 
-
-← **[[Cyverse-Account-Setup]]** 
-
-← **[[Jetstream-Account-Setup]]**
-
-# SLEAP:
+# SLEAP v1.4.1:
 
 **Official docs & videos first – skim or deep‑dive as needed**
 * Docs: <https://sleap.ai/> :contentReference[oaicite:3]{index=3}
