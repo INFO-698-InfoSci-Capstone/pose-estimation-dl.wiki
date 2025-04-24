@@ -1,5 +1,4 @@
 <!-- 04_Use_DLC.md -->
----
 
 # DeepLabCut v3.0.0.rc1 (PyTorch)
 
