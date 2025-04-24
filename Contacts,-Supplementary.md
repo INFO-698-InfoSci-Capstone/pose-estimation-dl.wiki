@@ -1,5 +1,7 @@
 
-# Contact
+# Contact List
+
+PLEASE NOTE: This solution was produced as part of a graduated capstone project; While the people listed below all contributed to the final product, and are more than willing to help, response times and support may vary based on ongoing commitments and availability. 
 
 | Role | Person | Email |
 |------|--------|--------|
