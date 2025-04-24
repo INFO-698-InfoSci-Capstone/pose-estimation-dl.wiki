@@ -1,5 +1,4 @@
 <!-- 01_Setup_CyVerse_Account.md -->
----
 
 # 1️⃣ Create your Free CyVerse Account
 
