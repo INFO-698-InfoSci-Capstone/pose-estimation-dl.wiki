@@ -13,4 +13,4 @@ JS2 gives you raw VMs with full root; great for heavier or custom workloads.
 | **3. Spin up a VM** | Use the JS2 portal → “Create Instance” → pick `GPU‑Large` template |
 | **4. Pull our image** | `docker pull ghcr.io/<org>/sleap-gpu:<tag>` |
 
-### ➡️ Next: **[[Use-DLC-App]]**  or  **[[Use-SLEAP-App]]** 
+### ➡️ Next: **[[Use-DeepLabCut-App]]**  or  **[[Use-SLEAP-App]]** 
