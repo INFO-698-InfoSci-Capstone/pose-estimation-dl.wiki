@@ -1,8 +1,6 @@
 <!-- 01_Setup_CyVerse_Account.md -->
 ---
 
-← **[[Home]]**
-
 # 1️⃣ Create your Free CyVerse Account
 
 1. Go to the CyVerse user‑portal and fill in the form (takes < 2 min).
