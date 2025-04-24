@@ -1,12 +1,6 @@
 <!-- 02_Setup_Jetstream2_Account.md -->
 ---
 
-title: Setup Jetstream2 Account
-nav_order: 3
-parent: Landing
----
-
-← **[[Home]]**
 
 # Jetstream2 (JS2) Quick‑Start
 
