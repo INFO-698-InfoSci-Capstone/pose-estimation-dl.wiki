@@ -18,4 +18,6 @@ Official walk‑through: <https://learning.cyverse.org/home/account/> :contentRe
 * Click **Launch**, choose ≥ 1 GPU, 16 GB RAM (training likes head‑room).
 * Hit **Start** – the VM boots and opens a noVNC desktop running Kasm.
 
-### ➡️ Next: **[[Use-DeepLabCut-App]]**  or  **[[Use-SLEAP-App]]** 
+_Continue to **[[Use-DeepLabCut-App]] →**_
+
+_Continue to **[[Use-SLEAP-App]] →**_
