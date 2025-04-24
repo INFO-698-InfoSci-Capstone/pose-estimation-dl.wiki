@@ -1,11 +1,6 @@
 <!-- 01_Setup_CyVerse_Account.md -->
 ---
 
-title: Setup CyVerse Account
-nav_order: 2
-parent: Landing
----
-
 ← **[[Home]]**
 
 # 1️⃣ Create your Free CyVerse Account
@@ -26,4 +21,4 @@ Official walk‑through: <https://learning.cyverse.org/home/account/> :contentRe
 * Click **Launch**, choose ≥ 1 GPU, 16 GB RAM (training likes head‑room).
 * Hit **Start** – the VM boots and opens a noVNC desktop running Kasm.
 
-➡️ Next: **[[Use-SLEAP-App]]** (if that’s your toolkit) or **[[Use-DLC-App]]**.
+### ➡️ Next: **[[Use-DLC-App]]**  or  **[[Use-SLEAP-App]]** 
