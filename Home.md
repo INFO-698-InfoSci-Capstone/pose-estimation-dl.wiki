@@ -108,3 +108,4 @@ Fast Track accelerates your research. No bloated installs, no outdated tutorials
 ---
 
 _Continue to **[[Cyverse-Account-Setup]] →**_
+_Continue to **[[Jetstream-Account-Setup]] →**_
