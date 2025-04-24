@@ -1,6 +1,4 @@
 <!-- 02_Setup_Jetstream2_Account.md -->
----
-
 
 # Jetstream2 (JS2) Quick‑Start
 
