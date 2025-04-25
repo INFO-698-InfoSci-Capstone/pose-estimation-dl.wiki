@@ -26,7 +26,6 @@ Click "Launch"
 ## 3️⃣ Locate & launch our container
 
 * In the DE, open **Apps → Search** and type `DeepLabCut` or `SLEAP`.
-* Click **Launch**, choose ≥ 1 GPU, 16 GB RAM (training likes head‑room).
 
 <img width="689" alt="image" src="https://github.com/user-attachments/assets/bf3617a7-84a6-47f9-a315-8f7d1b92fa2b" />
 
