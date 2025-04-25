@@ -3,7 +3,11 @@
 # 1️⃣ Create your Free CyVerse Account
 
 1. Go to the CyVerse user‑portal and fill in the form (takes < 2 min).
-   <https://user.cyverse.org/signup> :contentReference[oaicite:0]{index=0}
+   <https://user.cyverse.org/signup> 
+
+![image](https://github.com/user-attachments/assets/80ddfa3f-9ced-4f75-bf00-29953b92825b)
+Make sure you use your U of A email
+
 2. Confirm the email.
 3. Log in once so the account is activated on the backend.
 
