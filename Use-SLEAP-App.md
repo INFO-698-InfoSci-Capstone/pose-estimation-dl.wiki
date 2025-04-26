@@ -42,6 +42,10 @@ A terminal should open. Type: ```unzip your_zip_folder_name.zip -d ~/Desktop/you
 ### Create project
 ![image](https://github.com/user-attachments/assets/b6113ca7-611f-41af-8ed1-830f365b26a4)
 
+![image](https://github.com/user-attachments/assets/1ab24b7d-4084-43d1-afec-f0dbf26c8f3b)
+
+![image](https://github.com/user-attachments/assets/04d8ed3d-9d35-45d8-a1ae-9a6e9392e21f)
+
 
 ### Label frames
 ### Train network
