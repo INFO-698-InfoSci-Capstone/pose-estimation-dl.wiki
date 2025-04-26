@@ -6,11 +6,43 @@
 * Docs: <https://sleap.ai/> :contentReference[oaicite:3]{index=3}
 * Tutorial playlist: <https://www.youtube.com/playlist?list=PLwElhFbHA8zjl6X4_GBhf8K5WCRMQuivx> :contentReference[oaicite:4]{index=4}
 
+
+
 ### Import Data
 - Open Browser
 - Copy your cloud directory URL
 - Login with Credentials
+
+![image](https://github.com/user-attachments/assets/7f5da00b-6efb-4e78-bebb-96c684079002)
+
+
+
+![image](https://github.com/user-attachments/assets/a6549c55-b1a0-484d-b640-30d2d1c710a2)
+
+1. Download your videos (either by checking a bunch individually, or a whole file
+2. It will download as a zip can then click on your downloads in your browser and see that zip. You can then open your downloads in your file explorer and be taken to the location
+![image](https://github.com/user-attachments/assets/b9c994a0-34f2-4060-bf5c-95ee200a4336)
+
+
+3. Once in your file explorer, right click on the zip folder to rename (if it doesn't already have a name that you are comfortable with) -> give them a naming convention suggestions
+
+![image](https://github.com/user-attachments/assets/85f07744-8065-4202-9d23-668654da7439)
+
+
+4. Right click off to the side (but still in the file explorer), click "Open Terminal Here" (so that it opens in your downloads directory). 
+
+![image](https://github.com/user-attachments/assets/cbc2f3b7-ab9d-4903-9060-9fbff90ba5f5)
+
+A terminal should open. Type: ```unzip your_zip_folder_name.zip -d ~/Desktop/your_zip_folder_name  ``` where "your_zip_folder_name" is whatever you named it to in the previous step. Hit enter
+
+5. You should now have a folder on your desktop with the videos you are interested in
+
+![image](https://github.com/user-attachments/assets/85678459-14d4-40b1-80bc-996c8228053c)
+
 ### Create project
+![image](https://github.com/user-attachments/assets/b6113ca7-611f-41af-8ed1-830f365b26a4)
+
+
 ### Label frames
 ### Train network
 ### Evaluate
