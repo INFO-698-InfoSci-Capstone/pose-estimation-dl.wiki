@@ -46,9 +46,35 @@ A terminal should open. Type: ```unzip your_zip_folder_name.zip -d ~/Desktop/you
 
 ![image](https://github.com/user-attachments/assets/04d8ed3d-9d35-45d8-a1ae-9a6e9392e21f)
 
+![image](https://github.com/user-attachments/assets/8bc65fad-826c-41d2-b466-9ac566a04037)
+
+![image](https://github.com/user-attachments/assets/af0b299d-7ca2-43ba-a780-c6ac3cfa456b)
+
+![image](https://github.com/user-attachments/assets/54ad16b0-0c18-4c84-973b-dede0e5e10c2)
+
+
+
+
+
 
 ### Label frames
+
+![image](https://github.com/user-attachments/assets/910dd1f9-95be-4b4e-a524-97d44706b225)
+
+![image](https://github.com/user-attachments/assets/adc61769-9c01-41f6-befa-cf5cadb4b541)
+
+![image](https://github.com/user-attachments/assets/9e6edfbb-cf95-4764-baf6-e23c32fc8fe7)
+
+![image](https://github.com/user-attachments/assets/4d420914-a167-4548-9397-5df72038c1f9)
+
+![image](https://github.com/user-attachments/assets/497c9ef1-1759-45cc-a9bb-a37011817ef2)
+
 ### Train network
+
+![image](https://github.com/user-attachments/assets/22c7ffda-044d-4855-bf8a-5a0d57493d6a)
+
+![image](https://github.com/user-attachments/assets/48afbc91-9186-4670-85c0-fe1e9f70f413)
+
 ### Evaluate
 ### Batch predict
 ### Analyze
