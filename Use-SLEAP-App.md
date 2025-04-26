@@ -3,7 +3,7 @@
 # SLEAP v1.4.1
 
 **Official docs & videos first – skim or deep‑dive as needed**
-* Docs: <https://sleap.ai/> :contentReference[oaicite:3]{index=3}
+* Docs: <https://sleap.ai/>
 * Tutorial playlist: <https://www.youtube.com/playlist?list=PLwElhFbHA8zjl6X4_GBhf8K5WCRMQuivx>
 
 
