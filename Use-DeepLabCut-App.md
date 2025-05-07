@@ -4,10 +4,26 @@
 
 ## (❗ under construction, ready soon 😄 )
 
-Core reference docs: <https://deeplabcut.github.io/DeepLabCut/> :contentReference[oaicite:5]{index=5}
-YouTube channel: <https://www.youtube.com/channel/UC2HEbWpC_1v6i9RnDMy-dfA> :contentReference[oaicite:6]{index=6}
-
 ## Typical session
+
+### Start
+
+![image](https://github.com/user-attachments/assets/8dd39e42-0474-44da-a783-687a23d53151)
+
+```bash
+#Source to and activate the environment
+source activate DEEPLABCUT
+
+#Run the app
+python -m deeplabcut
+```
+
+hit "skip"
+
+![image](https://github.com/user-attachments/assets/c77251e7-2c12-430e-918f-d317baedd257)
+
+Before creating a new project, navigate to your browser to your cloud storage of choice, where you data will live (e.g., Microsoft OneDrive, Google Drive)
+
 
 
 ### Import Data
