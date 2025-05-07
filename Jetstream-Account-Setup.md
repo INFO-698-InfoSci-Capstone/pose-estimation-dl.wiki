@@ -1,6 +1,6 @@
 <!-- 02_Setup_Jetstream2_Account.md -->
 
-# Jetstream2 (JS2) Quick‑Start
+# Jetstream2 (JS2) Quick‑Start (❗ under construction, ready soon 😄 )
 
 JS2 gives you raw VMs with full root; great for heavier or custom workloads.
 
