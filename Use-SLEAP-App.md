@@ -1,6 +1,8 @@
 <!-- 03_Use_SLEAP.md -->
 
-# SLEAP v1.4.1 (❗under construction, ready soon 😄 )
+# SLEAP v1.4.1 
+
+## (❗under construction, ready soon 😄 )
 
 **Official docs & videos first – skim or deep‑dive as needed**
 * Docs: <https://sleap.ai/>
